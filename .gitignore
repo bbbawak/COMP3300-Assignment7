@@ -29,3 +29,6 @@ obj/
 *.tmp
 *.log
 
+# Zip files for submission
+*.zip
+
